@@ -23,3 +23,9 @@ body {
     box-shadow: 0px 1px 2px 0 rgb(0 0 0 / 0.05);
     /* border: red 1px solid; */
 }
+
+@media (width >= 768px) {
+    #root {
+        padding: 64px 16px;
+    }
+}

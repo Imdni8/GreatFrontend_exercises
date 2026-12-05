@@ -56,3 +56,28 @@ button.secondary {
     border-style: solid;
     border-color: #e5e5e5;
 }
+
+@media (width >= 768px) {
+    h1 {
+        font-size: 48px;
+        line-height: 48px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    .content {
+        gap: 24px;
+    }
+
+    .btn-grp {
+        margin: 64px 0 32px;
+        gap: 32px;
+    }
+
+    button {
+        flex: none;
+        padding: 16px 24px;
+    }
+}
