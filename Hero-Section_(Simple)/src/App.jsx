@@ -1,17 +1,20 @@
 import "./App.css";
+import Button from "./components/Button";
 import heroImg from "./assets/prism.png";
 
 function App() {
     return (
         <>
-            <h1>Well crafted abstract images</h1>
-            <p>
-                High quality abstract images for your projects, wallpaper and
-                presentations.
-            </p>
+            <div className="content">
+                <h1>Well crafted abstract images</h1>
+                <p>
+                    High quality abstract images for your projects, wallpaper
+                    and presentations.
+                </p>
+            </div>
             <div className="btn-grp">
-                <button className="primary">See pricing</button>
-                <button className="secondary">Learn more</button>
+                <Button type="secondary">Learn more</Button>
+                <Button type="primary">See pricing</Button>
             </div>
             <img src={heroImg} alt="Hero image" />
         </>
