@@ -24,8 +24,18 @@ body {
     /* border: red 1px solid; */
 }
 
-@media (width >= 768px) {
+@media (768px < width < 1439px) {
     #root {
         padding: 64px 16px;
+    }
+}
+
+@media (width >= 1440px) {
+    #root {
+        gap: 32px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 96px;
     }
 }

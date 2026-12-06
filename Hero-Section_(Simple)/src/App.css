@@ -57,7 +57,7 @@ button.secondary {
     border-color: #e5e5e5;
 }
 
-@media (width >= 768px) {
+@media (768px < width < 1439px) {
     h1 {
         font-size: 48px;
         line-height: 48px;
@@ -79,5 +79,34 @@ button.secondary {
     button {
         flex: none;
         padding: 16px 24px;
+    }
+}
+
+@media (width >= 1440px) {
+    img {
+        width: 696px;
+    }
+
+    button {
+        flex: 0 1 auto;
+    }
+
+    h1 {
+        font-size: 60px;
+        line-height: 60px;
+    }
+
+    p {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .content {
+        gap: 24px;
+    }
+
+    .btn-grp {
+        margin: 64px 0;
+        gap: 32px;
     }
 }
