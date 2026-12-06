@@ -24,7 +24,7 @@ body {
     /* border: red 1px solid; */
 }
 
-@media (768px < width < 1439px) {
+@media (650px < width < 1439px) {
     #root {
         padding: 64px 16px;
     }
